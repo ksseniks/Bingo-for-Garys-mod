@@ -1,0 +1,7 @@
+"Bingo"
+{
+	"base"		"base"
+	"title"		"Bingo"
+	"maps"		"ph_restoraunt"
+	"menusystem"	"1"
+}
